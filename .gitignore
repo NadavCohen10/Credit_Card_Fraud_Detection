@@ -1,0 +1,23 @@
+# Data files
+data/
+
+# LaTeX source (PDF report is tracked instead)
+reports/main.tex
+
+# Python caches
+**/__pycache__/
+*.pyc
+*.pyo
+
+# Virtual environment
+venv/
+
+# CatBoost training artifacts
+catboost_info/
+
+# macOS metadata
+.DS_Store
+
+# IDE files
+.idea/
+.vscode/
